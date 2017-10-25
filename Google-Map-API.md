@@ -1,5 +1,3 @@
-# Google Map API
-
 ## Find the latitude and the longitude of destination
 
 Request format:
