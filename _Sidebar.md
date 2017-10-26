@@ -3,7 +3,7 @@
  - Miscellaneous
    - [[Hardware|Car Hardware]]
    - [[Google Map API|Google Map API]]
-   - [[Head Tracking]|[Head Tracking]]
+   - [[Head Tracking|Head Tracking]]
  - Templates
    - [[Weekly Report Template|Weekly Report Template]]
    - [[In Person Meeting Template|In Person Meeting Template]]
