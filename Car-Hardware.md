@@ -4,11 +4,13 @@ Ol' laptop - hdmi + vga output
 
 1 or 2 kinects.
 
-Possibly more cameras facing forward.
+Possibly more cameras facing forward. Stereo?
 
-Dashboard needs to be modified.
+Cell phone telephone.
 
-Inverter for power... estimated 600 watts (but we can use a kill-a-watt to verify max wattage of all hardware).
-Monitors may be able to be driven from 12v.
+Dashboard needs to be modified. 2 Screens in place.
+
+Might need an inverter.
 
 Laptop (and other hardware) may be driven from boost converters. https://www.amazon.com/uxcell-Converter-Regulator-Waterproof-Transformer/dp/B01N4109JD/
+If monitors can accept 12-14v input, or 19v input, then we will not need an inverter for them.
