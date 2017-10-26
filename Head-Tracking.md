@@ -9,3 +9,5 @@ Although there are many libraries that handle human recognition for Kinect we de
 We don't know what the driver will look like. However we know what a human looks like. If we can recognize the face of the driver, we can tell approximately where they will be located in the depth map. With this information we can learn the partial 3D representation of the driver. From this representation we can align the HUD with the driver.
 
 
+
+
