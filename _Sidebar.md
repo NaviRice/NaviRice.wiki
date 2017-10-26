@@ -1,6 +1,6 @@
  - [[Home|Home]]
  - [[Meeting Times|Meeting Times]]
- - Miscellaneous
+ - Research
    - [[Hardware|Car Hardware]]
    - [[Google Map API|Google Map API]]
    - [[Head Tracking|Head Tracking]]
