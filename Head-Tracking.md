@@ -1,4 +1,3 @@
-# Head Tracking
 There are two options for head tracking. It is either with a wearable indicator or without.
 For the best user experience we will be focusing on the latter.
 
