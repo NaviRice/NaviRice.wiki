@@ -3,8 +3,8 @@
  - Research
    - [[Hardware|Car Hardware]]
    - [[Android|Android]]
+   - [[MapBox API|MapBox API]]
    - [[Google Map API|Google Map API]]
-   - [[Assets|Assets]]
    - [[Head Tracking|Head Tracking]]
  - Templates
    - [[Weekly Report Template|Weekly Report Template]]
