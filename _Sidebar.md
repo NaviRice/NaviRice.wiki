@@ -4,6 +4,7 @@
    - [[Hardware|Car Hardware]]
    - [[Android|Android]]
    - [[Google Map API|Google Map API]]
+   - [[Assets]|Assets]
    - [[Head Tracking|Head Tracking]]
  - Templates
    - [[Weekly Report Template|Weekly Report Template]]
