@@ -1,7 +1,8 @@
  - [[Home|Home]]
  - [[Meeting Times|Meeting Times]]
- - Research
+ - Research/Documentation
    - [[Hardware|Car Hardware]]
+     - [[Dashboard Evolution|Dashboard]]
    - [[Android|Android]]
    - [[MapBox API|MapBox API]]
    - [[Google Map API|Google Map API]]
