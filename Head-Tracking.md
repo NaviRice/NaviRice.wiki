@@ -9,7 +9,7 @@ Although there are many libraries that handle human recognition for Kinect we de
 We don't know what the driver will look like. However we know what a human looks like. If we can recognize the face of the driver, we can tell approximately where they will be located in the depth map. With this information we can learn the partial 3D representation of the driver. From this representation we can align the HUD with the driver.
 
 ### Safety
-According to https://gaming.stackexchange.com/questions/13713/can-the-xbox-kinect-laser-cause-vision-problems, the First generation Kinect sensor has the potential to cause eye damage if used up close to extended periods of time, due to the infrared laser used for depth processing (![Class 1 Laser](file:///home/binam/Downloads/Xbox-One-KInect-sensor-product-guide_ANZ.pdf)). However, the 2nd Generation Kinect sensor does not use an infrared laser, so further research is required. We are using the 2nd Generation Kinect.
+According to https://gaming.stackexchange.com/questions/13713/can-the-xbox-kinect-laser-cause-vision-problems, the First generation Kinect sensor has the potential to cause eye damage if used up close to extended periods of time, due to the infrared laser used for depth processing (Class 1 Laser). However, the 2nd Generation Kinect sensor does not use an infrared laser, so further research is required. We are using the 2nd Generation Kinect.
 
 ## Potentially using 2 Kinects
 Kinects v1 used IR light pattern projection, and cause interference with each other. Because the Kinect v2 uses the time of flight of the infrared light to determine depth, which doesn't cause conflicts.
