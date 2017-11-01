@@ -1,3 +1,5 @@
+![](https://i.imgur.com/A4CyvnX.jpg)
+![](https://i.imgur.com/kwv0Vzs.jpg)
 # Testing small monitors on dashboard
 Below is the result of putting two small monitors where the dashboard would go:
 ![](https://github.com/byliuyang/NaviRice/blob/master/Images/SmallMonitorsHorizontal.jpg)
