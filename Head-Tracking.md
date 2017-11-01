@@ -11,5 +11,10 @@ We don't know what the driver will look like. However we know what a human looks
 ### Safety
 According to https://gaming.stackexchange.com/questions/13713/can-the-xbox-kinect-laser-cause-vision-problems, the First generation Kinect sensor has the potential to cause eye damage if used up close to extended periods of time, due to the infrared laser used for depth processing. However, the 2nd Generation Kinect sensor does not use an infrared laser, so further research is required. We are using the 2nd Generation Kinect.
 
-
-
+## Testing in light and Darkness
+Testing Kinect in the light (works):
+![](https://github.com/byliuyang/NaviRice/blob/master/Images/KinectLight.jpg)
+Testing Kinect in the dark (Also works, but the phone camera is bad resolution):
+![](https://github.com/byliuyang/NaviRice/blob/master/Images/KinectDark.jpg)
+Showing depth change by pointint to kinect:
+![](https://github.com/byliuyang/NaviRice/blob/master/Images/KinectDepth.jpg)
