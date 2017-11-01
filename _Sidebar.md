@@ -2,11 +2,14 @@
  - [[Meeting Times|Meeting Times]]
  - Research/Documentation
    - [[Hardware|Car Hardware]]
-     - [[Dashboard Evolution|Dashboard]]
    - [[Android|Android]]
-   - [[MapBox API|MapBox API]]
-   - [[Google Map API|Google Map API]]
+   - Maps
+     - [[MapBox API|MapBox API]]
+     - [[Google Map API|Google Map API]]
    - [[Head Tracking|Head Tracking]]
+ - Documentation
+   - [[Architecture|Architecture]]
+   - [[Dashboard|Dashboard]]
  - Templates
    - [[Weekly Report Template|Weekly Report Template]]
    - [[In Person Meeting Template|In Person Meeting Template]]
