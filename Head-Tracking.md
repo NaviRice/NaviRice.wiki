@@ -21,3 +21,6 @@ Testing Kinect in the dark (Also works, but the phone camera is bad resolution):
 ![](https://github.com/byliuyang/NaviRice/blob/master/Images/KinectDark.jpg)
 Showing depth change by pointint to kinect:
 ![](https://github.com/byliuyang/NaviRice/blob/master/Images/KinectDepth.jpg)
+
+## Micro-service adaptation
+Since we decided to build our system with Micro-service architecture first thing to do was to create a server program that can distribute the images coming from the Kinect. Here is our [implementation](https://github.com/NaviRice/KinectServer) 
