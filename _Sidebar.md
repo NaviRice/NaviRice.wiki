@@ -2,6 +2,7 @@
  - [[Meeting Times|Meeting Times]]
  - Research/Documentation
    - [[Hardware|Car Hardware]]
+   - [[Rendering|Rendering]]
    - [[Android|Android]]
    - Maps
      - [[MapBox API|MapBox API]]
