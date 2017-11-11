@@ -33,3 +33,51 @@ Step 5. Draw Trace grid to real screen, sampling from virtual screen FBO.
 
 Step 6. Adjust if needed.
    - Performance tweeks, VST adjustments, etc.
+
+
+
+
+
+
+
+
+Details stuff.
+
+Step 1.
+ - For starters, just approximate by making the VST encompass the entire windshield... pretty easy to do. (bounds)
+ - May add some code to use the previous frame's post adjust VST + some multiplier * the delta in head position.
+
+Step 2.
+ - For starters, trace on CPU.
+ - 2 separate buffers for vertex data. Texcoord data + indices can be pretty much static, only needs to be updated if the # of grid sections is changed. (make function "update VST texcoords")
+ - Cpu will need to stream position data if traced on CPU.
+ - To do post-trace VST adjust without updating texcoords, just use uniforms to adjust bounds. A single vec4 should be good enough. (or just don't and use scissor)
+ - For starters, don't bother with a mipmapped heightmap, or trace equation (if equation is successful, that will be the best)
+ - height map will also require normals, equation will just be programatically done.
+ - Curve is just easier in general + faster.
+
+Step 3.
+ - If a grid trace vertex lands on the screen, then all of its neighbors need to be used to bound VST.
+ - Can just use grid width + VST grid pos to do a "wide bounds check", no need to check 8 times.
+ - That's it (ezpz)
+
+Step 4.
+ - Do what you want to do, idk its just render whatever to a FBO.
+
+Step 5.
+ - Vertex shader is pretty much this.(pseudo)
+    in vec2 tc; // generally static, grid size
+    in vec2 loc; // from trace
+    uniform vec4 adjust; // adjusted post vst trace bounds
+    out vec2 ftc;
+    gl_Position = loc
+    ftc = tc + some offset for the adjust idk;
+
+ - Fragment shader just then samples at texture. May do some extra stuff here, but that should be all we need to get going
+
+
+Step 6.
+ - Adjust resolution of VST
+ - Adjust trace grid size
+ - Time everything
+ - Show performance profile on laptop screen
