@@ -86,6 +86,12 @@ Step 6.
 
 
 
+Raytracing the heightmap
+
+find ray-"map" intersection... basically where the ray enters the volume that the heighmap encompasses.
+Start trace from there.
+
+
 
 https://playtechs.blogspot.com/2007/03/raytracing-on-grid.html
 
