@@ -81,3 +81,14 @@ Step 6.
  - Adjust trace grid size
  - Time everything
  - Show performance profile on laptop screen
+
+
+
+
+
+
+https://playtechs.blogspot.com/2007/03/raytracing-on-grid.html
+
+
+http://www.tevs.eu/project_i3d08.html
+(basically just custom mip resolve of highest point and then check lower levels on collision)
