@@ -91,6 +91,12 @@ Raytracing the heightmap
 find ray-"map" intersection... basically where the ray enters the volume that the heighmap encompasses.
 Start trace from there.
 
+End trace at the exit of said volume.
+(ray-cubiod is easy to get).
+
+
+Can then do binary search, since windshield is entirely concave from our trace starting angle.
+
 
 
 https://playtechs.blogspot.com/2007/03/raytracing-on-grid.html
