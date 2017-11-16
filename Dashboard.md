@@ -10,3 +10,4 @@ However we would need 3 vertical montiors to fit the dashboard, and also a compu
 As you can see it's a perfect fit directly upto the airbag, and covers a little more than half the window pane as represented by the long wood piece. The piece does not interfere with the drivers hands.
 ![](https://github.com/byliuyang/NaviRice/blob/master/Images/LargeMonitorHeight.jpg)
 The height goes almost to the top as well as shown via the hand.
+![](https://i.imgur.com/0KeuOR7.jpg)
