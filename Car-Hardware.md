@@ -1,3 +1,5 @@
+![](https://i.imgur.com/0KeuOR7.jpg)
+
 Likely 2 monitors - 20 inch 16:9 1600x900 ones
 
 Ol' laptop - hdmi + vga output
