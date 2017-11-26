@@ -146,11 +146,11 @@ Binary search along the trace zone against the depth texture.
 
 Now we have an intersection point in planeboxspace, we can get the normal in planebox-unsquished-space by sampling the texture too.
 
-Convert intersection point to worldspace by using the planebox forward matrix. Convert normal to worldspace by using the planebox forward rotation-only matrix.
+Convert intersection point to worldspace by using the planebox forward matrix. Convert normal to worldspace by using the planebox forward rotation-only matrix. Use worldspace ray direction (from back then) to compute new ray direction.
 
 Now we have a new ray in worldspace. P is the intersection point, P0 is the worldspace normal.
 
-Convert Ray to physical screen space using the "forward" matrix. (can be combined with the previous matrix for speed (save 2 matrix mults)).
+Convert Ray to physical screen space using the "forward" matrix. (can be combined with the previous matrix for speed (save 1 matrix mults)). Doing this with the ray direction doesnt help, as as need worldspace to get a direction before we transform it to physical screen space.
 
 ray groundplane intersection (ezpz, just check where ray.z == 0).
 
@@ -160,6 +160,11 @@ Intersection point is our final glFragPosition.
 
 Lets count some things.
 
-Total matrix mults = 6 (slightly optimized = 4, could be 3 if i was crazy and did some weird normal stuff)
+Total matrix mults = 6 (slightly optimized = 5, could be 3 if i was crazy and did some weird normal stuff)
 
 Texture Fetches = idk * depth fetches. Depends on binary search. + 1 for normal.
+
+
+Some ideas
+
+Do the normals and reflection vector calculation in planebox space, so it takes fewer matrix multiplications. - hard math.
