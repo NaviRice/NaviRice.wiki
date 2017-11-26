@@ -106,3 +106,60 @@ https://playtechs.blogspot.com/2007/03/raytracing-on-grid.html
 
 http://www.tevs.eu/project_i3d08.html
 (basically just custom mip resolve of highest point and then check lower levels on collision)
+
+
+
+
+
+![Planebox](https://i.imgur.com/TFhfzj2.png)
+
+
+Actual ray trace notes.
+
+
+
+Matrices
+
+"forward" and "inverse" are always inverted from eachother
+
+Virtual screen matricies. ("forward" model->world and "inverse" - projection matrix).
+
+planebox matricies("forward" - model->world, "inverse" - world->model (basically a ortho projection), "forward rotation only" - model->world for normals)
+
+physical screen matricies("inverse" - world -> model, "forward" -> model->world (only for debug rendering))
+
+
+
+Ray start!
+
+Transform the tracegrid into worldspace using virtual screen forward matrix.
+
+Delta with virtual screen origin and normalize to get a ray. (P = vst origin, P0 = normalize(transformed_tracegrid - P))
+(might not normalize at this point, idk)
+
+Convert ray to planebox space, using planebox inverse matrix. (may have to re normalize, idk)
+
+Intersect with both top and bottom planebox planes, (its easy now since its basically seeing where ray.z == 1.0 or ray.z == 0.0) to get the "trace zone".
+
+
+Binary search along the trace zone against the depth texture.
+
+Now we have an intersection point in planeboxspace, we can get the normal in planebox-unsquished-space by sampling the texture too.
+
+Convert intersection point to worldspace by using the planebox forward matrix. Convert normal to worldspace by using the planebox forward rotation-only matrix.
+
+Now we have a new ray in worldspace. P is the intersection point, P0 is the worldspace normal.
+
+Convert Ray to physical screen space using the "forward" matrix. (can be combined with the previous matrix for speed (save 2 matrix mults)).
+
+ray groundplane intersection (ezpz, just check where ray.z == 0).
+
+
+Intersection point is our final glFragPosition.
+
+
+Lets count some things.
+
+Total matrix mults = 6 (slightly optimized = 4, could be 3 if i was crazy and did some weird normal stuff)
+
+Texture Fetches = idk * depth fetches. Depends on binary search. + 1 for normal.
