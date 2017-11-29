@@ -2,6 +2,10 @@
 
 ![](https://i.imgur.com/0gGAWJ2.jpg)
 
+![](https://i.imgur.com/32easTu.jpg)
+
+![](https://i.imgur.com/iK5Mw44.jpg)
+
 
 Likely 2 monitors - 20 inch 16:9 1600x900 ones
 
