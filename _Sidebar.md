@@ -15,6 +15,7 @@
    - [[Weekly Report Template|Weekly Report Template]]
    - [[In Person Meeting Template|In Person Meeting Template]]
  - Meeting Minutes
+   - [[2017/11/30 - Advisor|Minutes 2017-11-30]]
    - [[2017/11/20|Minutes 2017-11-20]]
    - [[2017/11/16 - Advisor|Minutes 2017-11-16]]
    - [[2017/11/09 - Advisor|Minutes 2017-11-09]]
