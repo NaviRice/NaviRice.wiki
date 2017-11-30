@@ -111,7 +111,7 @@ http://www.tevs.eu/project_i3d08.html
 
 
 
-![Planebox](https://i.imgur.com/TFhfzj2.png)
+![Planebox](https://i.imgur.com/BwJ77jX.jpg)
 
 
 Actual ray trace notes.
