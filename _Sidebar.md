@@ -2,6 +2,7 @@
  - [[Meeting Times|Meeting Times]]
  - Research/Documentation
    - [[Hardware|Car Hardware]]
+     - [[Wiring|Wiring]]
    - [[Rendering|Rendering]]
    - [[Android|Android]]
    - Maps
