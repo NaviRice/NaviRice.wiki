@@ -5,4 +5,4 @@
 ## Hardware
 ## Software
 ## Research
-# What we're going to do
+# What we're going to do/Doing
