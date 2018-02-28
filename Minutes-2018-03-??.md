@@ -1,0 +1,31 @@
+# Agenda
+
+## Proposed Goal
+
+Create an augmented reality system via the windshield for drivers to aid navigation.
+
+# What we did
+
+## Paper
+
+
+## Hardware
+
+
+## Software
+
+### Rendering Server 
+ - Updated NAV dll system to not be overly complex
+
+### HeadTracking
+
+### Phone Application
+
+# What we're going to do/Doing (By next term meeting)
+
+ - Add font rendering (Alex & Can)
+ - Finish connecting Mobile app to rendering server (Alex and Harry)
+ - Complete final merge with two Headtracking branches (Binam & Can)
+ - Save a prelearned headtracking model that has trained on lots of data. (Can)
+ - Run everything in the car, and make sure everything works. Continue to improve latency issues (Whole Team)
+ - Create base outline of our final report (Whole Team)
