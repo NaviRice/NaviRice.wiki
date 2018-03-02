@@ -12,6 +12,7 @@ Create an augmented reality system via the windshield for drivers to aid navigat
 ## Hardware
  - Got Monitor motherboard standoffs epoxied to the monitor.
    - still need to finish up the wiring for it.
+![https://i.imgur.com/LAKg9TE.jpg](https://i.imgur.com/LAKg9TE.jpg)
 
 
 ## Software
