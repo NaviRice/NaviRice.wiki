@@ -26,7 +26,7 @@ Create an augmented reality system via the windshield for drivers to aid navigat
 ### Phone Application
 
 # What we're going to do/Doing (By next term meeting)
-
+ - Possibly switch rendering over to enaengine style renderqueue system (Alex)
  - Add font rendering (Alex & Can)
  - Finish connecting Mobile app to rendering server (Alex and Harry)
  - Complete final merge with two Headtracking branches (Binam & Can)
