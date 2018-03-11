@@ -20,13 +20,16 @@ Create an augmented reality system via the windshield for drivers to aid navigat
 
 ### Rendering Server 
  - Updated NAV dll system to not be overly complex
+ - Added UBO management system
+ - Added enaengine style multithreaded renderqueue(s)
 
 ### HeadTracking
 
 ### Phone Application
 
 # What we're going to do/Doing (By next term meeting)
- - Possibly switch rendering over to enaengine style renderqueue system (Alex)
+ - Switch rendering over to renderqueue (Alex)
+ - Add gl state tracker (Alex)
  - Add font rendering (Alex & Can)
  - Finish connecting Mobile app to rendering server (Alex and Harry)
  - Complete final merge with two Headtracking branches (Binam & Can)
