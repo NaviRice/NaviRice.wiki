@@ -19,7 +19,11 @@ Create an augmented reality system via the windshield for drivers to aid navigat
 ## Software
 
 ### Rendering Server 
- - Updated NAV dll system to not be overly complex
+ - Simplified NAV dynamic linked library
+![Initialize rendering from renderer](https://github.com/NaviRice/NaviRice/blob/master/Images/RendererInitServer.png)
+
+![Send current step to rendering server](https://github.com/NaviRice/NaviRice/blob/master/Images/RenderingServerTestingClient.png)
+
  - Added UBO management system
  - Added enaengine style multithreaded renderqueue(s)
 
