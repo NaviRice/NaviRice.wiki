@@ -20,9 +20,8 @@ Create an augmented reality system via the windshield for drivers to aid navigat
 
 ### Rendering Server 
  - Simplified NAV dynamic linked library
-![Initialize rendering from renderer](https://github.com/NaviRice/NaviRice/blob/master/Images/RendererInitServer.png)
-
-![Send current step to rendering server](https://github.com/NaviRice/NaviRice/blob/master/Images/RenderingServerTestingClient.png)
+ - Redid NAV server to exist entirely within renderer.
+ - Got renderer connected with android application.
 
  - Added UBO management system
  - Added enaengine style multithreaded renderqueue(s)
@@ -35,7 +34,6 @@ Create an augmented reality system via the windshield for drivers to aid navigat
  - Switch rendering over to renderqueue (Alex)
  - Add gl state tracker (Alex)
  - Add font rendering (Alex & Can)
- - Finish connecting rendering server to renderer(Alex and Harry)
  - Get accelerometer data and send it rendering server (Harry) 
  - Complete final merge with two Headtracking branches (Binam & Can)
  - Save a prelearned headtracking model that has trained on lots of data. (Can)
